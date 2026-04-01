@@ -1,0 +1,1398 @@
+[
+  {
+    "uuid": "6cfd3561-129a-f687-9e17-6731fa4bae24",
+    "title": "",
+    "references": []
+  },
+  {
+    "uuid": "efe2390c-c507-3f6c-6072-46b406b4033c",
+    "title": "",
+    "references": []
+  },
+  {
+    "uuid": "f5f39854-1efd-1978-4cb0-c7fa2a25b930",
+    "title": "VILA MILITAR NO",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=f5f39854-1efd-1978-4cb0-c7fa2a25b930"
+    ]
+  },
+  {
+    "uuid": "35a4bd3c-50b7-11e1-bf0a-00270e07db9f",
+    "title": "DRACENA - SF-22-V-D-II-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=35a4bd3c-50b7-11e1-bf0a-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "9f76404f-8804-da81-5040-a0843d82a50f",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SA-20-X-A-IV-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9f76404f-8804-da81-5040-a0843d82a50f"
+    ]
+  },
+  {
+    "uuid": "374be62e-50b7-11e1-9918-00270e07db9f",
+    "title": "IC\u00c9M - SF-22-X-B-I-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=374be62e-50b7-11e1-9918-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "8475fa48-c7e7-11df-8a97-00270e07db9f",
+    "title": "ARIPUAN\u00c3 - SC-21-Y-A - 250.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8475fa48-c7e7-11df-8a97-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "9d1384e8-b89c-cb7d-6b1b-ade6c21373dc",
+    "title": "CAVA NE",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9d1384e8-b89c-cb7d-6b1b-ade6c21373dc"
+    ]
+  },
+  {
+    "uuid": "e85ad0e5-80f4-11eb-97f9-ace010d874fe",
+    "title": "RIO PAU D",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e85ad0e5-80f4-11eb-97f9-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "7bf4577a-c7e7-11df-b315-00270e07db9f",
+    "title": "UTIARITI - SD-21-V-D-I - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7bf4577a-c7e7-11df-b315-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "aa80e9fa-c7e7-11df-8b81-00270e07db9f",
+    "title": "BELA VISTA - SB-20-Y-B-V - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=aa80e9fa-c7e7-11df-8b81-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "e7595763-80f4-11eb-b176-ace010d874fe",
+    "title": "GATO - SC-23-Z-A-VI-3-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e7595763-80f4-11eb-b176-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "8b32ee18-c7e7-11df-a26d-00270e07db9f",
+    "title": "ALMAS - SC-23-Y-C-V - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8b32ee18-c7e7-11df-a26d-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "ddb1ede1-8211-39f0-dbf9-45f415e29b4a",
+    "title": "NOVA IGUACU",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ddb1ede1-8211-39f0-dbf9-45f415e29b4a"
+    ]
+  },
+  {
+    "uuid": "d8347f74-c7e7-11df-9b3a-00270e07db9f",
+    "title": "IPOR\u00c1 - SE-22-V-B - 250.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=d8347f74-c7e7-11df-9b3a-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "9b935f68-c7e7-11df-93cd-00270e07db9f",
+    "title": "SALINAS - SE-23-X-B-III - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9b935f68-c7e7-11df-93cd-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "cec428a4-2f76-4c45-a09e-f150484480ac",
+    "title": "S\u00c3O FRANCISCO DE ASSIS - SH-21-X-D-IV-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=cec428a4-2f76-4c45-a09e-f150484480ac"
+    ]
+  },
+  {
+    "uuid": "99e5f5e6-aca6-e54d-0494-7b5f47f8d0df",
+    "title": "MI-842-1 - SB-20-V-C-III-1 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=99e5f5e6-aca6-e54d-0494-7b5f47f8d0df"
+    ]
+  },
+  {
+    "uuid": "adac1d83-50e5-fb8c-9073-531ea8e3a861",
+    "title": "PIRAJU\u00cd - SF-22-X-D-IV-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=adac1d83-50e5-fb8c-9073-531ea8e3a861"
+    ]
+  },
+  {
+    "uuid": "1a2b6c8e-5d7a-11e1-87d5-00270e07db9f",
+    "title": "RIO SANTO ANT\u00d4NIO - SG-22-V-C-IV-1-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1a2b6c8e-5d7a-11e1-87d5-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "dcc06406-8f17-75ef-a082-65c4142183f0",
+    "title": "ORTOIMAGEM 1:50.000 \u00c1REA SA-20-X-B-II",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=dcc06406-8f17-75ef-a082-65c4142183f0"
+    ]
+  },
+  {
+    "uuid": "5d94e07a-eaca-4b30-84f6-69cd4f8312cc",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SB-19-Z-A-II-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=5d94e07a-eaca-4b30-84f6-69cd4f8312cc"
+    ]
+  },
+  {
+    "uuid": "7f86db40-14df-66ed-0d42-e5e6011273c9",
+    "title": "GUARATINGUET\u00c1 - SF-23-Y-B-VI - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7f86db40-14df-66ed-0d42-e5e6011273c9"
+    ]
+  },
+  {
+    "uuid": "f8634a23-0f12-bdee-dfec-e2cd74f73e1a",
+    "title": "GRANJA EMAPE - SD-23-V-B-III-1-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=f8634a23-0f12-bdee-dfec-e2cd74f73e1a"
+    ]
+  },
+  {
+    "uuid": "e0c6e46f-29fb-43dd-93ab-e323d60f1b45",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SB-19-X-C-II-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e0c6e46f-29fb-43dd-93ab-e323d60f1b45"
+    ]
+  },
+  {
+    "uuid": "afa07ef1-5c05-4e96-bbc7-7b5c12b0121c",
+    "title": "SALTINHO - SG-22-Y-A-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=afa07ef1-5c05-4e96-bbc7-7b5c12b0121c"
+    ]
+  },
+  {
+    "uuid": "e71409eb-80f4-11eb-8977-ace010d874fe",
+    "title": "C\u00d3RREGO NOVE GALHOS - SC-23-Y-B-IV-4-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e71409eb-80f4-11eb-8977-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "b13aa410-8227-412f-a46c-c479dd271948",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - NA-22-V-B-IV-2 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b13aa410-8227-412f-a46c-c479dd271948"
+    ]
+  },
+  {
+    "uuid": "6cf24891-8cc8-42a2-8252-40de02c7af93",
+    "title": "1957-3-NE - SD-24-V-B-VI-3-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6cf24891-8cc8-42a2-8252-40de02c7af93"
+    ]
+  },
+  {
+    "uuid": "879d038c-858f-11eb-92e0-ace010d874fe",
+    "title": "ANGICO - SD-23-Z-A-III-2-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=879d038c-858f-11eb-92e0-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "dfbe1543-2c32-a468-8de7-65183e6cabe1",
+    "title": "VELHO MOCAMBO DE SANTANA - SA-21-X-A-II-4 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=dfbe1543-2c32-a468-8de7-65183e6cabe1"
+    ]
+  },
+  {
+    "uuid": "3341c4d6-50b7-11e1-85e0-00270e07db9f",
+    "title": "DORES DE MACAMBU - SF-24-V-C-IV-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=3341c4d6-50b7-11e1-85e0-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "2486cf33-d628-90df-80f7-06c302c28c69",
+    "title": "IGARAP\u00c9 MAC\u00d3ARA - SA-19-X-D-I-2 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=2486cf33-d628-90df-80f7-06c302c28c69"
+    ]
+  },
+  {
+    "uuid": "2f703d0a-c7e8-11df-92a7-00270e07db9f",
+    "title": "IGARAPE IPIRANGA - SB-21-X-A-I - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=2f703d0a-c7e8-11df-92a7-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "1b4556e8-5d7a-11e1-a8dc-00270e07db9f",
+    "title": "CORONEL VIVIDA - N - SG-22-V-C-VI-4-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1b4556e8-5d7a-11e1-a8dc-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "e537262b-e885-3e38-a600-43d5998fb17b",
+    "title": "S\u00cdTIO NOVO - SD-23-X-A-IV-1-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e537262b-e885-3e38-a600-43d5998fb17b"
+    ]
+  },
+  {
+    "uuid": "62a29f94-e2a3-0486-4feb-5f39a3fd4d43",
+    "title": "SALTINHO - SG-22-Y-A-V-2-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=62a29f94-e2a3-0486-4feb-5f39a3fd4d43"
+    ]
+  },
+  {
+    "uuid": "b343987b-c393-40b8-8f83-bb5e03238e08",
+    "title": "PELOTAS - SH-22-Y-D-IV - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b343987b-c393-40b8-8f83-bb5e03238e08"
+    ]
+  },
+  {
+    "uuid": "b57c95eb-fdd8-4df3-95a6-1a72ba07b2c1",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SB-19-V-D-III-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b57c95eb-fdd8-4df3-95a6-1a72ba07b2c1"
+    ]
+  },
+  {
+    "uuid": "76be38df-8d78-46e8-02d0-a14c6a02abfa",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SB-18-Z-D-VI-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=76be38df-8d78-46e8-02d0-a14c6a02abfa"
+    ]
+  },
+  {
+    "uuid": "b0a4e8f7-d599-f328-5538-9c854c10d367",
+    "title": "VILA VELHA DO CASSIPOR\u00c9 - NA-22-V-B-VI-3-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b0a4e8f7-d599-f328-5538-9c854c10d367"
+    ]
+  },
+  {
+    "uuid": "89481d66-00e7-14c1-f27f-199a88d70a80",
+    "title": "ROS\u00c1RIO DO SUL \u2013 N - SH-21-Z-B-II-1-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=89481d66-00e7-14c1-f27f-199a88d70a80"
+    ]
+  },
+  {
+    "uuid": "0d3fe18c-22f6-47f4-b7b8-34c6369ebb8f",
+    "title": "MI-3015-2 - SH-21-Z-D-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=0d3fe18c-22f6-47f4-b7b8-34c6369ebb8f"
+    ]
+  },
+  {
+    "uuid": "9c54fbdc-c7e7-11df-a9cb-00270e07db9f",
+    "title": "MALACACHETA - SE-23-X-D-VI - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9c54fbdc-c7e7-11df-a9cb-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "9b8353ca-c7e7-11df-b9a8-00270e07db9f",
+    "title": "PADRE CARVALHO - SE-23-X-B-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9b8353ca-c7e7-11df-b9a8-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "679330ac-364d-eb92-9a9e-5e0dbcf3e18c",
+    "title": "PALMAS - SG-22-Y-B-II-3-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=679330ac-364d-eb92-9a9e-5e0dbcf3e18c"
+    ]
+  },
+  {
+    "uuid": "6c08b6af-14e9-6738-6bd4-de51d91cdaae",
+    "title": "VILA MILITAR-NO - SF-23-Z-B-IV-3-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6c08b6af-14e9-6738-6bd4-de51d91cdaae"
+    ]
+  },
+  {
+    "uuid": "fdc4c9a1-f467-2f30-f8f3-271fa76d1eb8",
+    "title": "SERRA DARA\u00c1-S - NA-20-Y-C-VI-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=fdc4c9a1-f467-2f30-f8f3-271fa76d1eb8"
+    ]
+  },
+  {
+    "uuid": "fa9bbf6e-8bd6-a581-c429-5ae4db8bff33",
+    "title": "FAZENDA MARIA - SD-23-Y-B-II-4-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=fa9bbf6e-8bd6-a581-c429-5ae4db8bff33"
+    ]
+  },
+  {
+    "uuid": "472129ef-e157-0f97-9e1b-51ee5197baa8",
+    "title": "2652-2 - SF-21-V-D-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=472129ef-e157-0f97-9e1b-51ee5197baa8"
+    ]
+  },
+  {
+    "uuid": "7425c61d-06c8-4c33-8e7b-96a750692b47",
+    "title": "ESCAVALDINHA - SC-23-Z-C-IV-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7425c61d-06c8-4c33-8e7b-96a750692b47"
+    ]
+  },
+  {
+    "uuid": "fef574dd-833b-23ff-b38f-2ffb946566db",
+    "title": "IGARAP\u00c9 PIRAIAUARI - SA-19-X-C-V-2 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=fef574dd-833b-23ff-b38f-2ffb946566db"
+    ]
+  },
+  {
+    "uuid": "be283ec4-52bb-6426-6979-e02a610f56e7",
+    "title": "URUCUIA - SE-23-V-B-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=be283ec4-52bb-6426-6979-e02a610f56e7"
+    ]
+  },
+  {
+    "uuid": "3ec7af6d-3278-42cf-aacf-4403401e01ba",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-19-X-C-I-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=3ec7af6d-3278-42cf-aacf-4403401e01ba"
+    ]
+  },
+  {
+    "uuid": "4b706c32-078b-b3bc-1884-6ed25218cfbd",
+    "title": "4\u009a PEF - SB-19-V-A-IV - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4b706c32-078b-b3bc-1884-6ed25218cfbd"
+    ]
+  },
+  {
+    "uuid": "924727c0-d140-11df-bf41-00270e07db9f",
+    "title": "CANDIDO SALES - SD-24-Y-C-V - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=924727c0-d140-11df-bf41-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "e89abd18-3379-2fd5-a836-799fe63f23a4",
+    "title": "RIO CARABINANI - SA-20-Z-A - 250.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e89abd18-3379-2fd5-a836-799fe63f23a4"
+    ]
+  },
+  {
+    "uuid": "67bee53f-a60e-47b8-943a-46d51a17e241",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SA-19-V-D-III-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=67bee53f-a60e-47b8-943a-46d51a17e241"
+    ]
+  },
+  {
+    "uuid": "e0139e69-b411-415f-a151-0e026d870762",
+    "title": "MA\u00c7AMBARA - SH-21-X-C-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e0139e69-b411-415f-a151-0e026d870762"
+    ]
+  },
+  {
+    "uuid": "13cbee1c-5c10-11ea-9ff9-2c600cb70969",
+    "title": "2355-3-SE-SE-24-V-D-II-3-SE-25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=13cbee1c-5c10-11ea-9ff9-2c600cb70969"
+    ]
+  },
+  {
+    "uuid": "f15e9837-d9f2-42ac-b351-3b77cd3a3361",
+    "title": "BARRO VERMELHO - SH-22-Y-A-II-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=f15e9837-d9f2-42ac-b351-3b77cd3a3361"
+    ]
+  },
+  {
+    "uuid": "6b6a1fb0-c415-4deb-d341-e8dc76efaaa9",
+    "title": "RIO URUBADI - SB-21-V-D-IV-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6b6a1fb0-c415-4deb-d341-e8dc76efaaa9"
+    ]
+  },
+  {
+    "uuid": "37352dae-8ded-4cc7-aa05-ebb3294e9689",
+    "title": "MI-2964-2-NE - SH-21-X-D-VI-2-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=37352dae-8ded-4cc7-aa05-ebb3294e9689"
+    ]
+  },
+  {
+    "uuid": "4212bc82-35b3-db04-3c01-ad5d7d05de51",
+    "title": "LINHA GA\u00daCHA - SB-21-X-B-II-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4212bc82-35b3-db04-3c01-ad5d7d05de51"
+    ]
+  },
+  {
+    "uuid": "f05886d0-a029-8e9e-64f4-fb1bd24ef966",
+    "title": "VILA JUNQUEIRA - SF-21-Z-D-V-3-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=f05886d0-a029-8e9e-64f4-fb1bd24ef966"
+    ]
+  },
+  {
+    "uuid": "01831df4-c7e8-11df-8edb-00270e07db9f",
+    "title": "PICU\u00cd - SB-24-Z-B-VI - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=01831df4-c7e8-11df-8edb-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "2458397e-303a-4d35-bf34-599e656c476c",
+    "title": "1657-1-NE - SC-24-Y-A-I-1-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=2458397e-303a-4d35-bf34-599e656c476c"
+    ]
+  },
+  {
+    "uuid": "a54695ca-c7e7-11df-aece-00270e07db9f",
+    "title": "IGARAPE CEARENSE - SA-22-Y-C-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=a54695ca-c7e7-11df-aece-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "5a181670-715c-7f1a-9198-a6f8167b9936",
+    "title": "ORTOIMAGEM 1:50.000 \u00c1REA NB-20-Z-D-IV",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=5a181670-715c-7f1a-9198-a6f8167b9936"
+    ]
+  },
+  {
+    "uuid": "263b4dc9-88c4-11eb-b297-ace010d874fe",
+    "title": "COSTA DOURADA - SE-24-Y-B-II-4-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=263b4dc9-88c4-11eb-b297-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "8690c4f3-997e-39e3-3e55-4b6f74e07b69",
+    "title": "SERRA DO DIVISOR - S - SB-18-Z-C-VI-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8690c4f3-997e-39e3-3e55-4b6f74e07b69"
+    ]
+  },
+  {
+    "uuid": "f23c9a19-3e95-0f9c-8460-eb8f55ea01a8",
+    "title": "0904-2 - SB-18-X-D-VI-2 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=f23c9a19-3e95-0f9c-8460-eb8f55ea01a8"
+    ]
+  },
+  {
+    "uuid": "b14f3764-3eb7-4ac1-be45-4623d917f88b",
+    "title": "LAGOA DAS PIRANHAS - SC-23-Z-C-III-3-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b14f3764-3eb7-4ac1-be45-4623d917f88b"
+    ]
+  },
+  {
+    "uuid": "87721a0a-858f-11eb-8b4c-ace010d874fe",
+    "title": "RAMALHO - SD-23-X-C-V-4-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=87721a0a-858f-11eb-8b4c-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "2ad2ff00-1d98-1a7d-2521-57d0665cbdc9",
+    "title": "ILHA DOS AFOGADOS - SI-22-V-C-II-1 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=2ad2ff00-1d98-1a7d-2521-57d0665cbdc9"
+    ]
+  },
+  {
+    "uuid": "1d8d817d-4f28-42ab-a5cf-9d67a9b8f75f",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - NA-22-Y-D-VI-1-NE - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1d8d817d-4f28-42ab-a5cf-9d67a9b8f75f"
+    ]
+  },
+  {
+    "uuid": "d21d6613-75ba-48f1-b8b4-e9042e2ae660",
+    "title": "1517-2-NE - SC-24-V-D-II-2-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=d21d6613-75ba-48f1-b8b4-e9042e2ae660"
+    ]
+  },
+  {
+    "uuid": "7fa29329-75cf-4e0c-890e-4bc282615a68",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SA-19-Y-D-II-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7fa29329-75cf-4e0c-890e-4bc282615a68"
+    ]
+  },
+  {
+    "uuid": "6d544183-6ed6-5b53-f25d-1fe729982990",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SC-19-V-B-I-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6d544183-6ed6-5b53-f25d-1fe729982990"
+    ]
+  },
+  {
+    "uuid": "ae23f5e6-3c2f-e367-13d7-ec226103c54a",
+    "title": "IGARAP\u00c9 BOEIROS - SB-19-V-C-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ae23f5e6-3c2f-e367-13d7-ec226103c54a"
+    ]
+  },
+  {
+    "uuid": "da54cbb3-b914-4bf2-9d87-53b663d576af",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-19-X-A-III-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=da54cbb3-b914-4bf2-9d87-53b663d576af"
+    ]
+  },
+  {
+    "uuid": "c1de5282-12df-a46c-5c11-80e191683787",
+    "title": "VILA VELHA - NA-22-V-B-VI-4 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c1de5282-12df-a46c-5c11-80e191683787"
+    ]
+  },
+  {
+    "uuid": "ee7d329a-ee0e-f345-4268-3467a87bf1fa",
+    "title": "2927-4-NO - SH-21-X-A-VI-4-NO - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ee7d329a-ee0e-f345-4268-3467a87bf1fa"
+    ]
+  },
+  {
+    "uuid": "28720948-c7e8-11df-b61c-00270e07db9f",
+    "title": "JACINTO - SE-24-V-B-I - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=28720948-c7e8-11df-b61c-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "1ba4ecf4-7230-4489-94bd-cbd937aa7348",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - NA-22-Z-C-II-1-NO - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1ba4ecf4-7230-4489-94bd-cbd937aa7348"
+    ]
+  },
+  {
+    "uuid": "4aa537e2-c7e8-11df-a94f-00270e07db9f",
+    "title": "REDENCAO - SC-22-X-A-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4aa537e2-c7e8-11df-a94f-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "d8079998-6e99-86d4-c516-2019dd5f853e",
+    "title": "IGARAP\u00c9 PRATICA - SB-21-X-C-I-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=d8079998-6e99-86d4-c516-2019dd5f853e"
+    ]
+  },
+  {
+    "uuid": "de87c9f7-418e-6850-c4c4-778e887960d2",
+    "title": "2680-3 - SF-23-X-C-VI-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=de87c9f7-418e-6850-c4c4-778e887960d2"
+    ]
+  },
+  {
+    "uuid": "173bba31-4e3c-080c-d838-2f5821829537",
+    "title": "MARITUBA - SA-22-X-D-III-3-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=173bba31-4e3c-080c-d838-2f5821829537"
+    ]
+  },
+  {
+    "uuid": "8213b4b9-73af-461e-bd8a-8b5b31509f7e",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-20-V-A-IV-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8213b4b9-73af-461e-bd8a-8b5b31509f7e"
+    ]
+  },
+  {
+    "uuid": "f45f25d5-4591-422b-b544-31929d1fd374",
+    "title": "FAZENDA CAMBAR\u00c1 - SD-23-V-D-V-1-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=f45f25d5-4591-422b-b544-31929d1fd374"
+    ]
+  },
+  {
+    "uuid": "c1908b47-cba5-4434-916c-c103b6a6f3f4",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SB-19-X-A-IV-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c1908b47-cba5-4434-916c-c103b6a6f3f4"
+    ]
+  },
+  {
+    "uuid": "8aa23a0e-fd5c-a1e4-c881-82b328f4771a",
+    "title": "SANTA ROSA DO OCO\u00cd - SG-21-X-D-III-3-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8aa23a0e-fd5c-a1e4-c881-82b328f4771a"
+    ]
+  },
+  {
+    "uuid": "6e377c7a-c7e7-11df-8877-00270e07db9f",
+    "title": "BOQUIRA - SD-23-X-B-V - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6e377c7a-c7e7-11df-8877-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "0b0c8a9d-e2d0-1af4-007f-76aec0ae3367",
+    "title": "SERINGAL LIBERDADE - SC-19-V-B-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=0b0c8a9d-e2d0-1af4-007f-76aec0ae3367"
+    ]
+  },
+  {
+    "uuid": "14458446-5c10-11ea-a896-2c600cb70969",
+    "title": "2393-3-NO-SE-24-V-D-V-3-NO-25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=14458446-5c10-11ea-a896-2c600cb70969"
+    ]
+  },
+  {
+    "uuid": "e05a8357-2122-4105-997f-0cbec478e8ba",
+    "title": "RIACHO SECO - SC-24-V-C-I-1-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e05a8357-2122-4105-997f-0cbec478e8ba"
+    ]
+  },
+  {
+    "uuid": "26178b1d-88c4-11eb-af06-ace010d874fe",
+    "title": "VILA MUTUM - SE-24-V-D-I-3-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=26178b1d-88c4-11eb-af06-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "51226ebd-b845-5ab2-279c-e76449a006a2",
+    "title": "MAPA TEM\u00c1TICO ESPECIAL - SA-20-X-D-VI-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=51226ebd-b845-5ab2-279c-e76449a006a2"
+    ]
+  },
+  {
+    "uuid": "36f60b55-8a42-4cbe-9cd6-4ba552ad7e69",
+    "title": "1442-4-SE - SC-24-X-A-IV-4-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=36f60b55-8a42-4cbe-9cd6-4ba552ad7e69"
+    ]
+  },
+  {
+    "uuid": "6059d863-df4e-42d8-804d-2837db364606",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-20-V-B-III-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6059d863-df4e-42d8-804d-2837db364606"
+    ]
+  },
+  {
+    "uuid": "63585404-ffda-d87e-9845-f59d6709cb56",
+    "title": "PRIMAVERA - SC-25-V-A-II-3-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=63585404-ffda-d87e-9845-f59d6709cb56"
+    ]
+  },
+  {
+    "uuid": "14b87a25-5e5c-3406-0ab2-10cbee4fd35a",
+    "title": "RIO DO BREU - SA-19-Z-D-V-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=14b87a25-5e5c-3406-0ab2-10cbee4fd35a"
+    ]
+  },
+  {
+    "uuid": "6d5729b8-7637-c999-0b48-3f68912268b9",
+    "title": "RIO ERIC\u00d3 - NB-20-Z-C-IV - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6d5729b8-7637-c999-0b48-3f68912268b9"
+    ]
+  },
+  {
+    "uuid": "b2592167-499f-4671-ba92-d0bde779bb75",
+    "title": "FL\u00d3RIDA - SH-21-X-D-II-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b2592167-499f-4671-ba92-d0bde779bb75"
+    ]
+  },
+  {
+    "uuid": "d304f028-b3c9-00c1-2230-15aee88dbec8",
+    "title": "FAZENDA JABORANDI AGR\u00cdCOLA - SD-23-V-D-V-3-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=d304f028-b3c9-00c1-2230-15aee88dbec8"
+    ]
+  },
+  {
+    "uuid": "8795dce0-858f-11eb-a02b-ace010d874fe",
+    "title": "VILA NOVA - SD-23-Z-A-II-1-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8795dce0-858f-11eb-a02b-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "b6da707c-c7e7-11df-89fa-00270e07db9f",
+    "title": "NOVA FRIBURGO - SF-23-Z-B-II-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b6da707c-c7e7-11df-89fa-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "c6788480-6a63-7229-2b3f-107381581f4d",
+    "title": "MI-448-3 - SA-19-Z-A-III-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c6788480-6a63-7229-2b3f-107381581f4d"
+    ]
+  },
+  {
+    "uuid": "15e7bbc4-c1b7-44ce-a8bf-228cf60733dc",
+    "title": "MI-3000-1-SE - SH-22-Y-B-VI-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=15e7bbc4-c1b7-44ce-a8bf-228cf60733dc"
+    ]
+  },
+  {
+    "uuid": "a1c025ba-c7e7-11df-af7a-00270e07db9f",
+    "title": "PIRATEVA - SA-22-Z-B-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=a1c025ba-c7e7-11df-af7a-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "e6f9ac92-80f4-11eb-8a47-ace010d874fe",
+    "title": "TAPAGEM - SC-23-X-D-V-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e6f9ac92-80f4-11eb-8a47-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "858e737e-8fcb-4be8-b77a-3bea49dc0d3f",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SA-20-Y-B-III-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=858e737e-8fcb-4be8-b77a-3bea49dc0d3f"
+    ]
+  },
+  {
+    "uuid": "dc257c8e-0cd6-21e7-dffa-0baa8b879a59",
+    "title": "VILA DO RIO PRETO - SA-22-V-B-II-2-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=dc257c8e-0cd6-21e7-dffa-0baa8b879a59"
+    ]
+  },
+  {
+    "uuid": "92d31295-1d8b-d07b-8bdb-cffb5f90209c",
+    "title": "SERRINHA - SG-22-Z-C-V-4-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=92d31295-1d8b-d07b-8bdb-cffb5f90209c"
+    ]
+  },
+  {
+    "uuid": "315446ac-3a51-4180-b771-ee4c332ab367",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-20-X-A-V-2 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=315446ac-3a51-4180-b771-ee4c332ab367"
+    ]
+  },
+  {
+    "uuid": "59700a15-0a74-37fc-1d63-86abff42eecb",
+    "title": "ASSENTAMENTO TURBILH\u00c3O II - SD-23-X-B-IV-1-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=59700a15-0a74-37fc-1d63-86abff42eecb"
+    ]
+  },
+  {
+    "uuid": "24bffd06-50b7-11e1-8b40-00270e07db9f",
+    "title": "PONTE VILA - SF-23-V-B-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=24bffd06-50b7-11e1-8b40-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "1fda8464-50b7-11e1-9921-00270e07db9f",
+    "title": "JA\u00da - SF-22-Z-B-II-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1fda8464-50b7-11e1-9921-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "dc883b7a-cb96-1580-7933-6e49968e3245",
+    "title": "VILA TAPARABU - NB-22-Y-D-V-4-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=dc883b7a-cb96-1580-7933-6e49968e3245"
+    ]
+  },
+  {
+    "uuid": "392610ee-a327-44c7-a91d-4fa4eeab0171",
+    "title": "LINHA ARROIO GRANDE - SH-22-Y-B-II-4-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=392610ee-a327-44c7-a91d-4fa4eeab0171"
+    ]
+  },
+  {
+    "uuid": "9ea43994-c57e-8f78-ede0-b01307586f27",
+    "title": "BAIRRO RIO PARDINHO - SG-22-X-D-II-2-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9ea43994-c57e-8f78-ede0-b01307586f27"
+    ]
+  },
+  {
+    "uuid": "cb902aa2-c7e7-11df-8353-00270e07db9f",
+    "title": "CALAMA - SC-20-X-A-I - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=cb902aa2-c7e7-11df-8353-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "22194819-0cb2-4b7b-ba66-b0190e5218ad",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - NA-22-Y-D-V-3-NO - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=22194819-0cb2-4b7b-ba66-b0190e5218ad"
+    ]
+  },
+  {
+    "uuid": "b6d5bea3-ae65-87a9-6104-4caca4968c8f",
+    "title": "MBO EROY ARANDU - SF-21-Z-D-I-1 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b6d5bea3-ae65-87a9-6104-4caca4968c8f"
+    ]
+  },
+  {
+    "uuid": "bd327e7c-2301-318a-dc26-13c5c5414185",
+    "title": "NOVA OLINDA DO NORTE - SA-21-Y-C-V - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=bd327e7c-2301-318a-dc26-13c5c5414185"
+    ]
+  },
+  {
+    "uuid": "1a0a97ea-8180-4aa4-b0cd-1798c911875d",
+    "title": "SANTA MARGARIDA DO SUL - SH-21-Z-B-III-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1a0a97ea-8180-4aa4-b0cd-1798c911875d"
+    ]
+  },
+  {
+    "uuid": "4fea01ec-bc03-9f36-0608-c7bec2684955",
+    "title": "S\u00c3O BARTOLOMEU - SF-23-X-A-III-4-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4fea01ec-bc03-9f36-0608-c7bec2684955"
+    ]
+  },
+  {
+    "uuid": "d9b37c62-774b-5606-e259-e77883bbfdb8",
+    "title": "RIO ALALA\u00da \u2013 SO - SA-20-X-B-III-1 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=d9b37c62-774b-5606-e259-e77883bbfdb8"
+    ]
+  },
+  {
+    "uuid": "858035c9-536a-87ac-9a3b-d7d4b5ea165a",
+    "title": "2927-4-NE - SH-21-X-A-VI-4-NE - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=858035c9-536a-87ac-9a3b-d7d4b5ea165a"
+    ]
+  },
+  {
+    "uuid": "c147b12e-789e-4679-b42b-857a57f78257",
+    "title": "1520-3-SE - SC-24-X-C-II-3-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c147b12e-789e-4679-b42b-857a57f78257"
+    ]
+  },
+  {
+    "uuid": "ca617fe3-f38b-4549-9a55-f9cefe58140c",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-20-X-A-V-1 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ca617fe3-f38b-4549-9a55-f9cefe58140c"
+    ]
+  },
+  {
+    "uuid": "daf8a907-7791-46a5-a223-c1a4615ebf4a",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - NA-21-Y-C-VI-3 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=daf8a907-7791-46a5-a223-c1a4615ebf4a"
+    ]
+  },
+  {
+    "uuid": "9ce57c1a-a334-11e0-af87-00270e07db9f",
+    "title": "MACAUBA - SC-22-Z-A-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9ce57c1a-a334-11e0-af87-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "d223d123-b8c0-41b1-9f4e-cbfac368dcc9",
+    "title": "VENDINHA - SH-22-V-D-V-4-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=d223d123-b8c0-41b1-9f4e-cbfac368dcc9"
+    ]
+  },
+  {
+    "uuid": "acc81b7c-d97f-42d4-a21d-80c68d6da9b6",
+    "title": "NASCENTE DO RIO DA EUG\u00caNIA - SC-21-Y-C-IV-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=acc81b7c-d97f-42d4-a21d-80c68d6da9b6"
+    ]
+  },
+  {
+    "uuid": "9b41039f-af9a-4dce-d36c-b3ba640ffeec",
+    "title": "IGARAP\u00c9 DA MOLOCA - SA-20-X-D-IV-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9b41039f-af9a-4dce-d36c-b3ba640ffeec"
+    ]
+  },
+  {
+    "uuid": "9eca212d-ea76-10a7-2147-004c6b3c7b7c",
+    "title": "PARED\u00c3O - SG-22-V-D-VI-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9eca212d-ea76-10a7-2147-004c6b3c7b7c"
+    ]
+  },
+  {
+    "uuid": "3eb6d768-9387-f43c-cfc3-eabd7acde662",
+    "title": "GOI\u00c2NIA - SE-22-X-B-IV - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=3eb6d768-9387-f43c-cfc3-eabd7acde662"
+    ]
+  },
+  {
+    "uuid": "b6392168-c7e7-11df-8d2f-00270e07db9f",
+    "title": "RIO BONITO - SF-23-Z-B-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b6392168-c7e7-11df-8d2f-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "b0981020-0f5f-eafa-4845-f203484c0df2",
+    "title": "IGARAP\u00c9 DO JOARI - SA-20-Z-A-V-4 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b0981020-0f5f-eafa-4845-f203484c0df2"
+    ]
+  },
+  {
+    "uuid": "9bc8687d-6252-4870-8ef0-14334e52fc81",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - SB-21-X-C-II-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9bc8687d-6252-4870-8ef0-14334e52fc81"
+    ]
+  },
+  {
+    "uuid": "096235b4-c7e8-11df-b3d3-00270e07db9f",
+    "title": "V\u00c1RZEA ALEGRE - SI-22-V-A-II-4 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=096235b4-c7e8-11df-b3d3-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "461cf259-c73b-4f73-6a80-104db24ff6e8",
+    "title": "CORONEL VIVIDA - SG-22-V-C-VI-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=461cf259-c73b-4f73-6a80-104db24ff6e8"
+    ]
+  },
+  {
+    "uuid": "95a0d57d-ee65-0a11-2e71-fa0b0090011f",
+    "title": "S\u00c3O MARCELO - SC-23-Y-D-II-2-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=95a0d57d-ee65-0a11-2e71-fa0b0090011f"
+    ]
+  },
+  {
+    "uuid": "4aae11b9-37bd-70e3-257f-aef066ff6051",
+    "title": "SANTA MARIA - SH-22-V-C-IV-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4aae11b9-37bd-70e3-257f-aef066ff6051"
+    ]
+  },
+  {
+    "uuid": "5c2b460a-2107-bd69-81ec-227e890e9b8c",
+    "title": "ARROJEL\u00c2NDIA - SD-23-V-D-VI-1-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=5c2b460a-2107-bd69-81ec-227e890e9b8c"
+    ]
+  },
+  {
+    "uuid": "e8a71ab8-80f4-11eb-a4c9-ace010d874fe",
+    "title": "SERRA DOURADA - SD-23-X-A-VI-3-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e8a71ab8-80f4-11eb-a4c9-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "3ca9b0be-c7e8-11df-9df2-00270e07db9f",
+    "title": "CAMPO NOVO - SG-22-Y-C-IV - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=3ca9b0be-c7e8-11df-9df2-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "a736f412-121c-8954-5bd5-5b41b9242573",
+    "title": "SALTO DO ITIQUIRA - SD-23-Y-C-II-3-NO - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=a736f412-121c-8954-5bd5-5b41b9242573"
+    ]
+  },
+  {
+    "uuid": "9a489b01-d46a-44e7-961e-709a841143fd",
+    "title": "MODELO DIGITAL DE SUPERF\u00cdCIE - NA-21-Z-B-III-1 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9a489b01-d46a-44e7-961e-709a841143fd"
+    ]
+  },
+  {
+    "uuid": "c4d35fe3-1558-fb05-11ce-c5860df2fa50",
+    "title": "RIO ARU\u00c3 - SB-20-V-B-I - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c4d35fe3-1558-fb05-11ce-c5860df2fa50"
+    ]
+  },
+  {
+    "uuid": "c4194771-148b-405a-8451-4b4cd878e025",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-22-V-D-I-2-NO - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c4194771-148b-405a-8451-4b4cd878e025"
+    ]
+  },
+  {
+    "uuid": "bc3051da-3329-4096-b2ec-e0088c05b2da",
+    "title": "MI-2799-2-NE - SG-21-X-B-III-2-NE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=bc3051da-3329-4096-b2ec-e0088c05b2da"
+    ]
+  },
+  {
+    "uuid": "29899ab8-06b4-47c2-a4db-144b8d4fb62f",
+    "title": "RIO DO MATO - SG-22-Y-B-V-4-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=29899ab8-06b4-47c2-a4db-144b8d4fb62f"
+    ]
+  },
+  {
+    "uuid": "8789f108-858f-11eb-80a3-ace010d874fe",
+    "title": "RIACHO DAS PEDRAS - SD-23-Y-B-III-2-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8789f108-858f-11eb-80a3-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "9ca456a9-be6f-0e02-c83a-542b9f769a57",
+    "title": "COLOMBO - SG-22-X-D-I-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=9ca456a9-be6f-0e02-c83a-542b9f769a57"
+    ]
+  },
+  {
+    "uuid": "28aac8ee-d492-d634-248a-30e31f18c001",
+    "title": "PONTA DO JUNCAL - SI-22-V-A-VI-1 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=28aac8ee-d492-d634-248a-30e31f18c001"
+    ]
+  },
+  {
+    "uuid": "62df739c-9a6e-d3ad-533f-8ac29aaba4bb",
+    "title": "MARAU\u00c1 - SA-19-Z-D-III-3 - 50000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=62df739c-9a6e-d3ad-533f-8ac29aaba4bb"
+    ]
+  },
+  {
+    "uuid": "32bbff45-780c-4985-be49-606fd38b577f",
+    "title": "LAGOA DA RO\u00c7A - SC-23-Z-A-VI-2-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=32bbff45-780c-4985-be49-606fd38b577f"
+    ]
+  },
+  {
+    "uuid": "7ef2c89f-6dfe-5661-540f-2e3ea733fe2a",
+    "title": "RIO MUTUMPARAN\u00c1 - SC-20-V-C-VI-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7ef2c89f-6dfe-5661-540f-2e3ea733fe2a"
+    ]
+  },
+  {
+    "uuid": "8b334e96-d140-11df-9d43-00270e07db9f",
+    "title": "CORRENTE - SC-23-Y-B-III - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8b334e96-d140-11df-9d43-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "dd1195d8-f988-a5ef-0e14-9424978bfb70",
+    "title": "CARANANZAL-SE - SA-20-V-C-I-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=dd1195d8-f988-a5ef-0e14-9424978bfb70"
+    ]
+  },
+  {
+    "uuid": "6d4de8e6-ad6a-4be7-4125-9b35a8459953",
+    "title": "FOZ DO RIO BARACUXI - NA-21-Y-D-IV-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6d4de8e6-ad6a-4be7-4125-9b35a8459953"
+    ]
+  },
+  {
+    "uuid": "70d6bc8f-015b-d2f3-7ea3-8de12ae00964",
+    "title": "CARTA TOPOGR\u00c1FICA VETORIAL - NA-22-Z-C-VI - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=70d6bc8f-015b-d2f3-7ea3-8de12ae00964"
+    ]
+  },
+  {
+    "uuid": "2ff1210e-c7e8-11df-8c75-00270e07db9f",
+    "title": "RIOZINHO DO ANFRIZIO - SB-21-X-D-I - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=2ff1210e-c7e8-11df-8c75-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "3ffbabc4-67fc-4cc7-9800-c84d95317aaf",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SB-18-Z-B-V-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=3ffbabc4-67fc-4cc7-9800-c84d95317aaf"
+    ]
+  },
+  {
+    "uuid": "fc5c8e31-bb8a-5e94-535d-158867df5f0c",
+    "title": "MANACAPURU - SA-20-Z-D-II-4-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=fc5c8e31-bb8a-5e94-535d-158867df5f0c"
+    ]
+  },
+  {
+    "uuid": "7b82fb36-592f-3975-85d4-06492641ff09",
+    "title": "IGARAP\u00c9 DO REPARTIMENTO - NA-22-Y-D-IV-4-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7b82fb36-592f-3975-85d4-06492641ff09"
+    ]
+  },
+  {
+    "uuid": "8d4a637a-8e9f-463e-b6a6-e3990c145260",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SA-19-Z-B-IV-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8d4a637a-8e9f-463e-b6a6-e3990c145260"
+    ]
+  },
+  {
+    "uuid": "20b3e448-1c64-4c35-b982-72817750dd76",
+    "title": "CERRO DO CHOVEDOR - SH-21-Z-A-III-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=20b3e448-1c64-4c35-b982-72817750dd76"
+    ]
+  },
+  {
+    "uuid": "608c3a52-4e6e-5493-d048-e6a6510b24cf",
+    "title": "MONTE ALEGRE - SB-19-Y-C-III - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=608c3a52-4e6e-5493-d048-e6a6510b24cf"
+    ]
+  },
+  {
+    "uuid": "a9636567-9c8b-4e14-b04b-f01af65b3bd8",
+    "title": "2394-2-SO - SE-24-V-D-VI-2-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=a9636567-9c8b-4e14-b04b-f01af65b3bd8"
+    ]
+  },
+  {
+    "uuid": "6af12379-2b1d-2bd2-a244-ff005ca33b48",
+    "title": "MARACAJ\u00c1 - SB-22-X-A-II - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6af12379-2b1d-2bd2-a244-ff005ca33b48"
+    ]
+  },
+  {
+    "uuid": "b4184bef-abb2-72bf-57bc-296e2df47b7e",
+    "title": "RIO S\u00c3O JER\u00d4NIMO - SA-19-Z-D-IV - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b4184bef-abb2-72bf-57bc-296e2df47b7e"
+    ]
+  },
+  {
+    "uuid": "5014e724-2714-acab-9929-86093cc815c0",
+    "title": "IGARAP\u00c9 DO VAI-QUEM-QUER - SA-20-Y-C-I-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=5014e724-2714-acab-9929-86093cc815c0"
+    ]
+  },
+  {
+    "uuid": "c25eb3f6-90d6-4dae-8376-c913427bc1f9",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - SB-18-Z-D-III-1 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=c25eb3f6-90d6-4dae-8376-c913427bc1f9"
+    ]
+  },
+  {
+    "uuid": "5fd88e65-d8c8-3871-8c91-013f0cdc1d6a",
+    "title": "CARACOL - SB-21-X-C - 250.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=5fd88e65-d8c8-3871-8c91-013f0cdc1d6a"
+    ]
+  },
+  {
+    "uuid": "87210b70-858f-11eb-b78b-ace010d874fe",
+    "title": "VILA DO ROS\u00c1RIO - SD-23-V-D-IV-4-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=87210b70-858f-11eb-b78b-ace010d874fe"
+    ]
+  },
+  {
+    "uuid": "7eea92fa-c7e7-11df-8f10-00270e07db9f",
+    "title": "GRANJA - SA-24-Y-C-III - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=7eea92fa-c7e7-11df-8f10-00270e07db9f"
+    ]
+  },
+  {
+    "uuid": "b1055878-8990-18ac-deda-2dfa09b22ae9",
+    "title": "RIO PARA\u00cdBA DO SUL - SF-23-Z-A-IV-2 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=b1055878-8990-18ac-deda-2dfa09b22ae9"
+    ]
+  },
+  {
+    "uuid": "0197c5e9-a880-76ec-925c-b89cae22b0b0",
+    "title": "JOCA TAVARES - SH-22-Y-C-I-1-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=0197c5e9-a880-76ec-925c-b89cae22b0b0"
+    ]
+  },
+  {
+    "uuid": "4c202cb9-d2ab-4710-b067-1d9b23c4f7ee",
+    "title": "ARROIO DO SALSO - SH-21-Z-B-I-4 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4c202cb9-d2ab-4710-b067-1d9b23c4f7ee"
+    ]
+  },
+  {
+    "uuid": "10e67484-2d92-45ef-ba71-00ef6420aeb6",
+    "title": "2392-4-NO - SE-24-V-D-IV-4-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=10e67484-2d92-45ef-ba71-00ef6420aeb6"
+    ]
+  },
+  {
+    "uuid": "01ac0de5-6e9c-4cac-a3ac-87bbea92058f",
+    "title": "1517-4-SO - SC-24-V-D-II-4-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=01ac0de5-6e9c-4cac-a3ac-87bbea92058f"
+    ]
+  },
+  {
+    "uuid": "6f10b68f-f5b1-f333-ba57-419a2fef25f1",
+    "title": "FOZ DO IGARAP\u00c9 REPARTIMENTO - NA-21-Y-D-III-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6f10b68f-f5b1-f333-ba57-419a2fef25f1"
+    ]
+  },
+  {
+    "uuid": "eda68a13-fbaf-384d-9582-ffb0f379acf0",
+    "title": "RIO TIQUI\u00c9 - NA-19-Y-D-VI - 100.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=eda68a13-fbaf-384d-9582-ffb0f379acf0"
+    ]
+  },
+  {
+    "uuid": "ac3f89b4-2828-b1b4-5d9f-967bf2aa5021",
+    "title": "ABAETETUBA - SA-22-X-D-V-1-SO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ac3f89b4-2828-b1b4-5d9f-967bf2aa5021"
+    ]
+  },
+  {
+    "uuid": "ee6df376-7c8d-2afd-4596-32b3a4df712c",
+    "title": "MISSAL - SG-21-X-D-III-2-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ee6df376-7c8d-2afd-4596-32b3a4df712c"
+    ]
+  },
+  {
+    "uuid": "77d539bb-5f79-93fe-41b9-7a657cd53144",
+    "title": "BARRINHA - SD-23-X-C-V-4-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=77d539bb-5f79-93fe-41b9-7a657cd53144"
+    ]
+  },
+  {
+    "uuid": "e407db4b-b9e8-d851-eee6-94cf29eef0cd",
+    "title": "ARAPARI - SA-22-V-B-II-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=e407db4b-b9e8-d851-eee6-94cf29eef0cd"
+    ]
+  },
+  {
+    "uuid": "ef097ebc-3ce1-89da-d0db-d9317285e6ef",
+    "title": "JOAQUIM T\u00c1VORA - SF-22-Z-C-III-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=ef097ebc-3ce1-89da-d0db-d9317285e6ef"
+    ]
+  },
+  {
+    "uuid": "6c6a08fe-0aa7-2c70-94a3-2b6526ca7303",
+    "title": "PALMAS - SC-22-Z-B-III-1-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=6c6a08fe-0aa7-2c70-94a3-2b6526ca7303"
+    ]
+  },
+  {
+    "uuid": "5250fdbb-4019-0f30-b904-39a1cb0dab8e",
+    "title": "PIRASSUNUNGA - SF-23-V-C-V-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=5250fdbb-4019-0f30-b904-39a1cb0dab8e"
+    ]
+  },
+  {
+    "uuid": "0197c5e9-a95b-7161-a2fd-7406d6730a04",
+    "title": "CAP\u00c3O DO LE\u00c3O - SH-22-Y-D-IV-3-NO - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=0197c5e9-a95b-7161-a2fd-7406d6730a04"
+    ]
+  },
+  {
+    "uuid": "8a8e4a91-e0c3-4ae8-8816-7283e182e439",
+    "title": "RIO BASTARDO GRANDE - SC-23-Y-D-III-3-SE - 25.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=8a8e4a91-e0c3-4ae8-8816-7283e182e439"
+    ]
+  },
+  {
+    "uuid": "4c182a8f-fea1-6e9e-d3f6-4ef913ce392b",
+    "title": "SAIC\u00c3 - N",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=4c182a8f-fea1-6e9e-d3f6-4ef913ce392b"
+    ]
+  },
+  {
+    "uuid": "1a2c08a5-e09b-412d-95a5-224f4043fc6b",
+    "title": "PORTO FIGUEIRA - SF-22-Y-C-I-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=1a2c08a5-e09b-412d-95a5-224f4043fc6b"
+    ]
+  },
+  {
+    "uuid": "71a1f781-701c-4774-88cb-b6b30cec5a1e",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - NA-22-Z-A-VI-3-NO - 25000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=71a1f781-701c-4774-88cb-b6b30cec5a1e"
+    ]
+  },
+  {
+    "uuid": "65379fcd-ae7f-4372-a52d-a732b679b6ec",
+    "title": "MOSAICO ORTORRETIFICADO COLORIDO - NA-20-Y-B-IV-3 - 50.000",
+    "references": [
+      "http://bdgex.eb.mil.br/mediador/index.php?modulo=download&acao=baixar&identificador=65379fcd-ae7f-4372-a52d-a732b679b6ec"
+    ]
+  }
+]
